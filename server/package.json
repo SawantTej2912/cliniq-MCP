@@ -20,7 +20,7 @@
     "icd-10",
     "mcp-server"
   ],
-  "author": "Cicatriiz",
+  "author": "Tejas",
   "license": "MIT",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.0.0",
